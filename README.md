@@ -1,6 +1,6 @@
-# p6m7g8-actions/cdktf-deploy
+# p6m7g8-actions/p6-cdktf-deploy
 
-- [p6m7g8-actions/cdktf-deploy](#p6m7g8-actionscdktf-deploy)
+- [p6m7g8-actions/p6-cdktf-deploy](#p6m7g8-actionsp6-cdktf-deploy)
   - [Usage](#usage)
 
 ## Usage
